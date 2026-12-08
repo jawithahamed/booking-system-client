@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 import api from "../api";
 
 export default function Register() {
@@ -33,6 +33,7 @@ export default function Register() {
       />
       <button type="submit">Register</button>
       <p>{msg}</p>
+      <p>Have an account? <Link to="/login">Login</Link></p>
     </form>
   );
 }

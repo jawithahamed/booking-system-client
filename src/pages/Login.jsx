@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 import api from "../api";
 
 export default function Login() {
@@ -28,6 +28,7 @@ export default function Login() {
       <input name="password" type="password" placeholder="Password" onChange={handleChange} />
       <button type="submit">Login</button>
       <p>{msg}</p>
+      <p>No account? <Link to="/register">Register</Link></p>
     </form>
   );
 }

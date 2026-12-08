@@ -5,11 +5,14 @@ import Bookings from "./pages/Bookings";
 
 export default function App() {
   return (
+      <>
+      <h1 className="brand">BookEasy</h1>
     <Routes>
       <Route path="/register" element={<Register />} />
       <Route path="/login" element={<Login />} />
       <Route path="/bookings" element={<Bookings />} />
 
     </Routes>
+      </>
   );
 }

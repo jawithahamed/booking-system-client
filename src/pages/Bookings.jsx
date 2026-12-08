@@ -41,8 +41,8 @@ export default function Bookings() {
   };
 
   return (
-    <div>
-      <button onClick={logout}>Logout</button>
+    <div className="container">
+      <button className="{logout}" onClick={logout}>Logout</button>
       <h2>Book a Slot</h2>
       <form onSubmit={handleSubmit}>
         <input name="service" placeholder="Service" onChange={handleChange} />
@@ -54,7 +54,7 @@ export default function Bookings() {
 
       <h2>My Bookings</h2>
       {bookings.map((b) => (
-        <p key={b._id}>
+        <p  className="booking" key={b._id}>
           {b.service} - {b.date} - {b.timeSlot}
         </p>
       ))}
