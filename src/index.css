@@ -113,7 +113,7 @@ button:active {
 .logout {
   width: auto;
   padding: 8px 16px;
-  margin-bottom: 20px;
+  margin-bottom: 40px;
   font-size: 13px;
   color: var(--text);
   background: #f3f4f6;
