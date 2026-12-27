@@ -1,14 +1,15 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
 
 :root {
-  --bg: #f6f7fb;
+  --bg: #cf0a97;
   --card: #ffffff;
   --text: #111827;
   --muted: #6b7280;
   --border: #e5e7eb;
-  --accent: #4f46e5;
-  --accent-dark: #4338ca;
+  --accent: #c41dde;
+  --accent-dark: #8515dae1;
   --accent-soft: #eef2ff;
+  --butt:
 }
 
 * {
@@ -39,7 +40,7 @@ body {
   letter-spacing: -0.3px;
   text-align: center;
   margin-bottom: 24px;
-  color: var(--accent);
+  color: var(--card);
 }
 
 form,
